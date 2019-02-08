@@ -9,7 +9,7 @@ This document describes all features on the application for each roles.
 On this page, the player can see the list of all armors of Monster Hunter World. Armors from the same set are regroup. For each armor, the player can see their elements and their decorations.
 ### 2.2.2 Decorations visualizations
 ### 2.2.3 Charms visualizations
-### 2.2.4 Talents visualizations
+### 2.2.4 Weapons visualizations
 ### 2.2.5 Build generation
 ### 2.2.6 Build creation
 # 3. Annexes

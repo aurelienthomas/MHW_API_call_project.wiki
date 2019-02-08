@@ -2,9 +2,11 @@
 This document describes all features on the application for each roles.
 # 2. Specifications
 ## 2.1 Context : actors and goals
-![](https://github.com/aurelienthomas/MHW_API_call_project/blob/master/Documentation/UseCase.png)
+![](https://github.com/aurelienthomas/MHW_API_call_project/blob/master/Documentation/Images/UseCase.png)
 ## 2.2 Armors customization features
-### 2.2.1 Armors visualization
+### 2.2.1 Armors visualizations
+![](https://github.com/aurelienthomas/MHW_API_call_project/blob/master/Documentation/Images/armors.PNG)
+On this page, the player can see the list of all armors of Monster Hunter World. Armors from the same set are regroup. For each armor, the player can see their elements and their decorations.
 ### 2.2.2 Decorations visualizations
 ### 2.2.3 Charms visualizations
 ### 2.2.4 Talents visualizations

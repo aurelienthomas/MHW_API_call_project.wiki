@@ -1,5 +1,6 @@
 # 1. Introduction
-This document describes all features on the application for each roles.
+This application uses informations about items of MHW.
+This document describes all features of the application for each roles.
 # 2. Specifications
 ## 2.1 Context : actors and goals
 ![](https://github.com/aurelienthomas/MHW_API_call_project/blob/master/Documentation/Images/UseCase.png)
@@ -29,5 +30,6 @@ The player can build his own set and customize it with decorations and charms th
 The player is able to send requests to get some specifics results like a specific armor with specifics talents on it for example. He writes the request in the text area and then he submits with the "Submit" button.
 # 3. Annexes
 ## 3.1 Acronyms and abbreviations
+MHW (Monster Hunter World) : the name of the video game.
 ## 3.2 Glossary
 ## 3.3 References

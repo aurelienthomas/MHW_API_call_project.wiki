@@ -15,7 +15,7 @@ On this page, the player can see the list of all armors of Monster Hunter World.
 ### 2.2.5 Build generation
 ### 2.2.6 Build creation
 ## 2.3 Sending requests
-![](https://github.com/aurelienthomas/MHW_API_call_project/Documentation/request.page.PNG)
+![](https://github.com/aurelienthomas/blob/master/MHW_API_call_project/Documentation/request.page.PNG)
 The player is able to send requests to get some specifics results like a specific armor with specifics talents on it for example. He writes the request in the text area and then he submits with the "Submit" button.
 # 3. Annexes
 ## 3.1 Acronyms and abbreviations

@@ -3,6 +3,8 @@ This document describes all features on the application for each roles.
 # 2. Specifications
 ## 2.1 Context : actors and goals
 ![](https://github.com/aurelienthomas/MHW_API_call_project/blob/master/Documentation/Images/UseCase.png)
+
+There is only one kind of user : the player. On this application, the player can visualize items (armors, charms, talents ...) and create his own set or armors.
 ## 2.2 Armors customization features
 ### 2.2.1 Armors visualizations
 ![](https://github.com/aurelienthomas/MHW_API_call_project/blob/master/Documentation/Images/armors.PNG)

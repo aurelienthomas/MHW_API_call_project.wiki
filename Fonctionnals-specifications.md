@@ -1,6 +1,6 @@
 # 1. Introduction
 This application uses informations about items of MHW.
-This document describes all features of the application for each roles.
+This document describes all features of the application for each role.
 # 2. Specifications
 ## 2.1 Context : actors and goals
 ![](https://github.com/aurelienthomas/MHW_API_call_project/blob/master/Documentation/Images/UseCase.png)

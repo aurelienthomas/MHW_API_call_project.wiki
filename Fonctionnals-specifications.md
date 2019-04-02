@@ -7,7 +7,7 @@ This document describes all features on the application for each roles.
 There is only one kind of user : the player. On this application, the player can visualize items (armors, charms, talents ...) and create his own set or armors.
 ## 2.2 Armors customization features
 ### 2.2.1 Armors visualizations
-![](https://github.com/aurelienthomas/MHW_API_call_project/blob/master/Documentation/Images/armors.PNG)
+![](https://github.com/aurelienthomas/MHW_API_call_project/blob/master/Documentation/request.page.PNG)
 On this page, the player can see the list of all armors of Monster Hunter World. Armors from the same set are regroup. For each armor, the player can see their elements and their decorations.
 ### 2.2.2 Decorations visualizations
 ### 2.2.3 Charms visualizations

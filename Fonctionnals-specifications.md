@@ -17,7 +17,7 @@ The player can see the list of all decorations with the description of all effec
 
 The player can see the list of all charms with the description of all effects.
 ### 2.2.4 Weapons visualizations
-
+![](https://github.com/aurelienthomas/MHW_API_call_project/blob/master/Documentation/Images/weapons.page.PNG)
 The player can see the list of all weapons with the description of each weapons.
 ### 2.2.5 Build generation
 

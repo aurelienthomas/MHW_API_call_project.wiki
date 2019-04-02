@@ -10,10 +10,20 @@ There is only one kind of user : the player. On this application, the player can
 ![](https://github.com/aurelienthomas/MHW_API_call_project/blob/master/Documentation/Images/armors.PNG)
 On this page, the player can see the list of all armors of Monster Hunter World. Armors from the same set are regroup. For each armor, the player can see their elements and their decorations.
 ### 2.2.2 Decorations visualizations
+
+The player can see the list of all decorations with the description of all effects.
 ### 2.2.3 Charms visualizations
+
+The player can see the list of all charms with the description of all effects.
 ### 2.2.4 Weapons visualizations
+
+The player can see the list of all weapons with the description of each weapons.
 ### 2.2.5 Build generation
+
+The player can generate his own build with caracteristics that he chooses on filters. As result, he gets the list of some builds which completes that caracteristics.
 ### 2.2.6 Build creation
+
+The player can build his own set and customize it with decorations and charms that he wants.
 ## 2.3 Sending requests
 ![](https://github.com/aurelienthomas/MHW_API_call_project/blob/master/Documentation/request.page.PNG)
 The player is able to send requests to get some specifics results like a specific armor with specifics talents on it for example. He writes the request in the text area and then he submits with the "Submit" button.

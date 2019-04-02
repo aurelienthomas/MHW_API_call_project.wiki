@@ -20,10 +20,10 @@ The player can see the list of all charms with the description of all effects.
 The player can see the list of all weapons with the description of each weapons.
 ### 2.2.5 Build generation
 
-The player can generate his own build with caracteristics that he chooses on filters. As result, he gets the list of some builds which completes that caracteristics.
+The player can generate his own build with caracteristics that he chooses on filters. He can submit filters with the "Submit" button. As result, he gets the list of some builds which completes that caracteristics.
 ### 2.2.6 Build creation
 
-The player can build his own set and customize it with decorations and charms that he wants.
+The player can build his own set and customize it with decorations and charms that he wants. To create it, the player clicks on lists and selects the element. During the creation, he can see caracteristics of his actual entire build.
 ## 2.3 Sending requests
 ![](https://github.com/aurelienthomas/MHW_API_call_project/blob/master/Documentation/request.page.PNG)
 The player is able to send requests to get some specifics results like a specific armor with specifics talents on it for example. He writes the request in the text area and then he submits with the "Submit" button.
